@@ -1,0 +1,9 @@
+#job-result {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  box-shadow: 5px 5px 10px #e0e0e0;
+}
+

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Get a Job</title>
+  </head>
+  <body>
+    <h1>Find me a Job</h1>
+    <form id="job-form">
+      <label for="job-title">Job Title:</label>
+      <input type="text" id="query" name="job-title" required />
+      <br /><br />
+      <label for="location">Location:</label>
+      <input type="text" id="country" name="location" required />
+      <br /><br />
+      <button type="submit">Search Jobs</button>
+      <p id="loading" style="display: none">Loading...</p>
+    </form>
+    <div id="job-result"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
